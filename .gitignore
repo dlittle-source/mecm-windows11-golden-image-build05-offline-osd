@@ -1,0 +1,34 @@
+# Deployment media and disk images
+*.iso
+*.wim
+*.swm
+*.esd
+*.vhd
+*.vhdx
+
+# Raw logs and event exports (publish only separately reviewed, sanitized excerpts)
+*.log
+*.evtx
+*.etl
+
+# Local files and secrets
+*.pfx
+*.p12
+*.key
+.env
+.env.*
+credentials*
+secrets*
+Thumbs.db
+Desktop.ini
+~$*
+
+# Raw driver packages and large installation files
+drivers/
+driverpackages/
+*.exe
+*.msi
+*.cab
+
+# Do not commit generated archive downloads
+*.zip
